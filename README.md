@@ -146,7 +146,7 @@
   <a href="https://www.linkedin.com/in/isaac-imaobong-samuel/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://twitter.com/zieecodes">
+  <a href="https://twitter.com/zieeco_">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter"/>
   </a>
   <a href="mailto:zieecosam@gmail.com">
